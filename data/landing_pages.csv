@@ -1,0 +1,6 @@
+url,load_time,has_cta,mobile_friendly
+https://example.com/home,5.4,no,yes
+https://example.com/pricing,3.1,yes,yes
+https://example.com/contact,2.6,yes,yes
+https://example.com/landing-ppc,6.2,no,no
+https://example.com/services,4.8,yes,yes

@@ -1,0 +1,7 @@
+campaign_name,utm_campaign,match_types,channel
+Brand_Search,brand_search,exact,search
+NonBrand-General,,broad,search
+Competitor_Search,competitor_search,phrase,search
+Remarketing_Display,remarketing,all,display
+PMax_Main,,auto,pmax
+Location_Search,location_search,exact,search
